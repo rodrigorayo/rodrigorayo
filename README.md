@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Rodrigo 👋
+Desarrollador Full Stack en Bolivia. Construyo sistemas de ventas, inventario y herramientas web.
 
-<!--
-**rodrigorayo/rodrigorayo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Stack
+JavaScript · TypeScript · React · Node.js · PostgreSQL · Git
 
-Here are some ideas to get you started:
+### 🚀 Proyectos destacados
+- **Qhatu**: [qué hace en una línea] → [link demo]
+- **Teach-Gen**: [qué hace en una línea]
+- **Proyecto de grado**: [tema]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Contacto
+[LinkedIn](...) · [Email](mailto:...)
